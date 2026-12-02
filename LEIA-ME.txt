@@ -1,0 +1,34 @@
+﻿GSTX CLEANER PC  -  v3.0   (by: GSTX)
+Limpeza, seguranca e manutencao do Windows em uma janela so.
+
+COMO USAR (nao precisa instalar nada, nem ter programas de edicao):
+
+1) Extraia esta pasta (botao direito no ZIP > "Extrair tudo") e deixe-a
+   em um lugar fixo, por exemplo dentro de Documentos. Nao mova depois.
+
+2) De dois cliques em  INSTALAR.bat
+   Ele libera os arquivos, cria o atalho "GSTX Cleaner" na Area de
+   Trabalho (com o icone) e abre o app.
+   Se o Windows avisar "protegeu seu computador":
+   clique em "Mais informacoes" e depois em "Executar assim mesmo".
+
+3) Aceite o pedido de administrador (clique em "Sim").
+
+Nas proximas vezes, use o atalho "GSTX Cleaner" da Area de Trabalho.
+Sem atalho: de dois cliques em GSTX-Cleaner.vbs.
+
+REQUISITOS
+- Windows 10 ou 11 (o PowerShell ja vem no Windows)
+- Conta com permissao de administrador
+- Internet para atualizar apps e o Windows
+
+SE NAO ABRIR
+- Confira se todos os arquivos desta pasta continuam juntos.
+- Abra o PowerShell como administrador, entre na pasta e rode:
+  powershell -ExecutionPolicy Bypass -File .\GSTX-Cleaner.ps1
+  (a mensagem de erro aparece na tela)
+
+CUIDADOS
+O app remove arquivos, desinstala programas e altera configuracoes do
+Windows. Leia a previa e as confirmacoes antes de aceitar. Os relatorios
+ficam na Area de Trabalho.
